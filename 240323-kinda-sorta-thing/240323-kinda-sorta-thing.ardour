@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Session version="7003" name="240323-kinda-sorta-thing" sample-rate="44100" session-range-is-free="0" id-counter="12693" rg-counter="3" name-counter="1" event-counter="158364" vca-counter="1">
+<Session version="7003" name="240323-kinda-sorta-thing" sample-rate="44100" session-range-is-free="0" id-counter="14246" rg-counter="3" name-counter="1" event-counter="161153" vca-counter="1">
   <ProgramVersion created-with="Ardour 6.9.0~ds0-1build1" modified-with="Ardour 8.4.0~ds1-2ubuntu8"/>
   <MIDIPorts>
     <Port name="Cue Control in" type="midi" direction="Input"/>
@@ -107,7 +107,7 @@
     <Region name="drums 2-2" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a28072243200@a0" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="6714" type="audio" first-edit="nothing" source-0="6668" master-source-0="6668" channels="1"/>
   </Regions>
   <Selection>
-    <StripableAutomationControl stripable="969" control="0" order="2"/>
+    <StripableAutomationControl stripable="6430" control="0" order="5"/>
   </Selection>
   <Locations>
     <Location id="263" name="session" start="b9600" end="b445591" flags="IsSessionRange" locked="0" timestamp="1711258001" cue="0"/>
@@ -739,7 +739,7 @@
       </IO>
       <MuteMaster mute-point="PostFader,Listen,Main" muted="0"/>
       <Controllable name="mute" id="6440" flags="Toggle,RealTime" value="0"/>
-      <Controllable name="phase" id="6442" flags="Toggle" value="0" phase-invert="0"/>
+      <Controllable name="phase" id="6442" flags="Toggle" value="1" phase-invert="1"/>
       <Automation>
         <AutomationList automation-id="solo" id="6437" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
         <AutomationList automation-id="solo-iso" id="6443" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
@@ -1877,11 +1877,11 @@ a409600 1
       </ExportFilename>
     </ExportProfile>
     <UI>
-      <Window name="key-editor" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
+      <Window name="key-editor" visible="0" x-off="34" y-off="341" x-size="597" y-size="480"/>
       <Window name="session-options-editor" visible="0" x-off="0" y-off="262" x-size="849" y-size="462"/>
       <Window name="speaker-config" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="about" visible="0" x-off="0" y-off="0" x-size="424" y-size="611"/>
-      <Window name="add-routes" visible="0" x-off="-1" y-off="-1" x-size="707" y-size="503"/>
+      <Window name="add-routes" visible="0" x-off="-1" y-off="-1" x-size="688" y-size="503"/>
       <Window name="add-video" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="inspector" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="audio-midi-setup" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
@@ -1914,7 +1914,9 @@ a409600 1
       <Window name="P-969-1054" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" custom-ui="1"/>
       <Window name="PM-969-1054" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-828-873" visible="0" x-off="478" y-off="0" x-size="382" y-size="400" custom-ui="1"/>
+      <Window name="P-828-12685" visible="0" x-off="425" y-off="201" x-size="495" y-size="250" custom-ui="1"/>
       <Window name="PM-828-873" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
+      <Window name="PM-828-12685" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-346-420" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" custom-ui="1"/>
       <Window name="PM-346-420" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="P-6430-6925" visible="0" x-off="564" y-off="0" x-size="769" y-size="455" custom-ui="1"/>
@@ -1925,8 +1927,6 @@ a409600 1
       <Window name="P-6481-6921" visible="0" x-off="539" y-off="0" x-size="818" y-size="386" custom-ui="1"/>
       <Window name="PM-6481-6995" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="PM-6481-6921" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
-      <Window name="P-828-12685" visible="0" x-off="425" y-off="201" x-size="495" y-size="250" custom-ui="0"/>
-      <Window name="PM-828-12685" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <GUIObjectState>
         <Object id="rtav 64" height="66" visible="1"/>
         <Object id="automation 68" height="66" visible="0"/>
